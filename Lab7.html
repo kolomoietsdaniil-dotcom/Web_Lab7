@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторна робота №7</title>
+</head>
+
+<body onload="alert('Сторінку повністю завантажено!')" 
+      onresize="console.log('Розмір вікна змінено!')"
+      onoffline="alert('Зʼєднання з інтернетом втрачено!')">
+
+    <h1 onclick="this.style.color='crimson'; alert('Колір змінено на червоний')">
+        Натисни на цей текст і він зміниться
+    </h1>
+
+    <h2 onmouseover="this.style.backgroundColor='lightyellow'; console.log('Курсор наведено на H2')"
+        onmouseout="this.style.backgroundColor='transparent'">
+        Блок тестування подій тексту
+    </h2>
+
+    <p>
+        Тут є <b onclick="this.style.color='blue'; alert('Ви клікнули на жирний текст!')">жирний текст</b> та <i onclick="this.style.fontSize='larger'; alert('Ви клікнули на курсивнийтекст!')">курсивний текст</i> для перевірки подій.
+    </p>
+
+    <p>
+    Корисні ресурси: 
+    <a href="https://uk.wikipedia.org/wiki/HTML">Wikipedia</a> | 
+    <a href="https://w3schools.com">W3Schools</a> | 
+    <a href="https://css.in.ua/">Css.in.ua</a>
+    </p>
+
+    <form>
+        <input type="button" value="Run Task" onclick="showLinks()">
+        <br><br>
+        <textarea id="linksOutput" rows="5" cols="50" placeholder="Тут з'являться посилання..."></textarea>
+    </form>
+
+    <h2>Блок тестування подій миші на малюнках</h2>
+    <img src="Submit_button.png" alt="Малюнок 1" width="150"
+     onmouseover="this.style.border='4px solid crimson'"
+     onmouseout="this.style.border='none'">
+
+    <img src="Submit_button.png" alt="Малюнок 2" width="150"
+     onclick="this.style.opacity='0.5'; alert('Прозорість малюнка змінено!')">
+
+    <h3>Пошук цілих чисел (Регулярні вирази)</h3>
+        <form>
+            <label for="regexText">Введіть вхідний текст:</label><br>
+            <textarea id="regexText" rows="3" cols="55">У 2026 році температура впала до -5 градусів, а ціна склала 1250 грн.</textarea>
+            <br><br>
+            <input type="button" value="Пошук інформації" onclick="findIntegers()">
+            <br><br>
+            <textarea id="intOutput" rows="3" cols="55" placeholder="Знайдені цілі числа..."></textarea>
+        </form>
+
+
+    <h3>Одновимірний масив A розміру N</h3>
+        <form>
+            <label for="arraySize">Розмір масиву N :</label>
+            <input type="number" id="arraySize" value="1" min="2" max="20">
+            <input type="button" value="Array Task" onclick="processArray()">
+            <br><br>
+            <textarea id="arrayOutput" rows="4" cols="55" placeholder="Тут з'явиться початковий та змінений масив A..."></textarea>
+        </form>
+
+
+
+    <script src="scripts.js"></script>
+</body>
+</html>
+    
